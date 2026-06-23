@@ -1,0 +1,301 @@
+SessionID,Date,Traffic_Source,Device,Country,Landing_Page,Pages_Visited,Session_Duration_Min,Bounce,Converted,Exit_Page
+SESS0001,2024-01-01,Google,Desktop,India,Home,7.0,3.77,No,No,Blog
+SESS0002,2024-01-01,Referral,Mobile,India,Home,1.0,6.04,No,No,About
+SESS0003,2024-01-01,Social Media,Mobile,India,Home,6.0,9.49,No,Yes,Login
+SESS0004,2024-01-01,Direct,Mobile,India,Pricing,3.0,2.33,No,No,Login
+SESS0005,2024-01-01,Google,Mobile,India,Pricing,,1.78,No,Yes,Contact
+SESS0006,2024-01-01,Google,Tablet,USA,Blog,2.0,4.96,Yes,No,About
+SESS0007,2024-01-01,Google,Mobile,India,Blog,2.0,7.42,No,No,Blog
+SESS0008,2024-01-01,Email,Desktop,USA,Home,4.0,6.47,No,Yes,Dashboard
+SESS0009,2024-01-01,Direct,Mobile,USA,Home,1.0,7.19,Yes,No,Login
+SESS0010,2024-01-01,Social Media,Desktop,UK,Home,3.0,2.57,No,No,Checkout
+SESS0011,2024-01-01,Google,Desktop,India,Pricing,9.0,7.66,Yes,Yes,Checkout
+SESS0012,2024-01-01,Referral,Desktop,UK,Home,7.0,0.58,No,No,Home
+SESS0013,2024-01-02,Social Media,Desktop,USA,Features,7.0,3.54,No,No,Pricing
+SESS0014,2024-01-02,Google,Tablet,India,Pricing,4.0,0.03,No,Yes,Dashboard
+SESS0015,2024-01-02,Google,Mobile,Canada,Pricing,2.0,1.77,No,No,Login
+SESS0016,2024-01-02,Google,Mobile,Australia,Pricing,4.0,2.05,No,Yes,Features
+SESS0017,2024-01-02,Google,Desktop,India,Home,6.0,2.27,No,No,Login
+SESS0018,2024-01-02,Direct,Desktop,India,Contact,3.0,5.35,No,No,Home
+SESS0019,2024-01-02,Direct,Desktop,Canada,Features,1.0,2.21,Yes,No,Checkout
+SESS0020,2024-01-02,Google,Desktop,UK,Home,8.0,2.68,No,No,Blog
+SESS0021,2024-01-02,Direct,Mobile,India,Blog,5.0,1.22,Yes,No,Features
+SESS0022,2024-01-02,Google,Mobile,India,Pricing,5.0,2.1,No,Yes,About
+SESS0023,2024-01-02,Google,Mobile,USA,Blog,4.0,1.16,No,No,Signup
+SESS0024,2024-01-02,Google,Desktop,USA,Features,6.0,0.34,No,No,Blog
+SESS0025,2024-01-03,Direct,Tablet,USA,Pricing,3.0,,Yes,No,Signup
+SESS0026,2024-01-03,Social Media,Mobile,USA,Home,9.0,4.96,Yes,No,Dashboard
+SESS0027,2024-01-03,Google,Mobile,USA,Home,5.0,4.35,No,No,Pricing
+SESS0028,2024-01-03,Direct,Mobile,UK,Pricing,3.0,2.8,Yes,No,Features
+SESS0029,2024-01-03,Direct,Desktop,India,Features,1.0,2.15,Yes,No,Contact
+SESS0030,2024-01-03,Google,Desktop,India,Home,6.0,8.96,Yes,Yes,Features
+SESS0031,2024-01-03,Direct,Desktop,UK,Home,2.0,3.29,No,No,Login
+SESS0032,2024-01-03,Google,Mobile,Canada,Blog,3.0,2.94,No,No,Checkout
+SESS0033,2024-01-03,Google,Desktop,USA,Contact,,0.12,No,No,Login
+SESS0034,2024-01-03,Email,Desktop,USA,Pricing,9.0,1.88,Yes,Yes,Login
+SESS0035,2024-01-03,Referral,Desktop,India,Home,8.0,2.15,Yes,No,Dashboard
+SESS0036,2024-01-03,Social Media,Desktop,USA,Home,2.0,2.29,No,No,Blog
+SESS0037,2024-01-04,Google,Mobile,USA,Home,8.0,3.91,No,No,Contact
+SESS0038,2024-01-04,Google,Mobile,India,Contact,9.0,3.43,Yes,No,Contact
+SESS0039,2024-01-04,Social Media,Desktop,India,Home,1.0,4.21,Yes,No,Login
+SESS0040,2024-01-04,Direct,Desktop,USA,Pricing,5.0,6.51,Yes,Yes,Signup
+SESS0041,2024-01-04,Google,Desktop,India,Home,8.0,7.54,No,Yes,Dashboard
+SESS0042,2024-01-04,Direct,Desktop,India,Pricing,2.0,5.7,No,Yes,Login
+SESS0043,2024-01-04,Google,Desktop,India,Features,4.0,14.01,Yes,Yes,Pricing
+SESS0044,2024-01-04,Email,Desktop,India,Blog,7.0,0.08,Yes,Yes,Checkout
+SESS0045,2024-01-04,Google,Desktop,India,Home,3.0,0.98,Yes,No,Blog
+SESS0046,2024-01-04,Social Media,Mobile,Canada,Home,5.0,0.03,No,No,About
+SESS0047,2024-01-04,Google,Mobile,USA,Home,8.0,4.69,Yes,No,Pricing
+SESS0048,2024-01-04,Direct,Desktop,UK,Contact,3.0,10.27,No,No,Signup
+SESS0049,2024-01-05,Direct,Desktop,UK,Blog,4.0,1.26,No,No,Features
+SESS0050,2024-01-05,Google,Mobile,USA,Pricing,9.0,11.78,No,Yes,Features
+SESS0051,2024-01-05,Referral,Mobile,India,Features,7.0,0.28,Yes,No,Pricing
+SESS0052,2024-01-05,Social Media,Mobile,USA,Features,1.0,12.26,Yes,No,Login
+SESS0053,2024-01-05,Email,Mobile,USA,Home,4.0,1.95,No,Yes,About
+SESS0054,2024-01-05,Email,Desktop,UK,Contact,4.0,0.48,No,Yes,Home
+SESS0055,2024-01-05,Direct,Desktop,USA,Pricing,9.0,2.99,No,Yes,Home
+SESS0056,2024-01-05,Email,Mobile,India,Home,6.0,1.34,No,Yes,Signup
+SESS0057,2024-01-05,Google,Desktop,India,Pricing,9.0,1.51,Yes,No,Login
+SESS0058,2024-01-05,Google,Mobile,USA,Home,6.0,1.65,No,No,Contact
+SESS0059,2024-01-05,Google,Tablet,USA,Home,6.0,7.31,No,Yes,Contact
+SESS0060,2024-01-05,Google,Mobile,USA,Features,5.0,3.49,Yes,No,Blog
+SESS0061,2024-01-06,Google,Desktop,USA,Home,5.0,,No,No,About
+SESS0062,2024-01-06,Google,Mobile,Australia,Features,,4.24,No,No,About
+SESS0063,2024-01-06,Social Media,Desktop,USA,Home,8.0,5.67,No,Yes,Features
+SESS0064,2024-01-06,Google,Mobile,India,Home,8.0,1.43,No,No,Dashboard
+SESS0065,2024-01-06,Google,Tablet,India,Home,1.0,2.4,No,No,Signup
+SESS0066,2024-01-06,Direct,Desktop,India,Home,8.0,,No,No,Home
+SESS0067,2024-01-06,Google,Tablet,India,Features,5.0,0.9,Yes,No,Signup
+SESS0068,2024-01-06,Social Media,Tablet,India,Home,2.0,5.14,Yes,No,Contact
+SESS0069,2024-01-06,Google,Desktop,India,Pricing,2.0,0.9,No,No,Contact
+SESS0070,2024-01-06,Referral,Desktop,India,Pricing,6.0,3.35,Yes,No,Pricing
+SESS0071,2024-01-06,Social Media,Desktop,India,Features,9.0,5.56,No,Yes,Blog
+SESS0072,2024-01-06,Google,Desktop,Canada,Contact,1.0,0.51,No,No,About
+SESS0073,2024-01-07,Google,Desktop,India,Features,6.0,3.77,No,No,Checkout
+SESS0074,2024-01-07,Social Media,Mobile,USA,Home,9.0,1.33,No,No,Signup
+SESS0075,2024-01-07,Social Media,Desktop,USA,Home,8.0,14.83,No,Yes,Contact
+SESS0076,2024-01-07,Social Media,Desktop,Australia,Home,6.0,2.97,Yes,No,Dashboard
+SESS0077,2024-01-07,Social Media,Mobile,India,Pricing,3.0,7.38,Yes,No,Features
+SESS0078,2024-01-07,Google,Desktop,USA,Home,8.0,3.6,Yes,No,Home
+SESS0079,2024-01-07,Google,Mobile,Australia,Pricing,9.0,0.2,No,Yes,Blog
+SESS0080,2024-01-07,Google,Desktop,Canada,Pricing,1.0,4.51,No,No,Dashboard
+SESS0081,2024-01-07,Email,Desktop,Canada,Home,9.0,13.61,Yes,Yes,Blog
+SESS0082,2024-01-07,Direct,Mobile,India,Features,6.0,4.14,No,No,Pricing
+SESS0083,2024-01-07,Google,Mobile,India,Home,6.0,7.7,No,Yes,Checkout
+SESS0084,2024-01-07,Google,Mobile,UK,Home,4.0,9.7,No,Yes,Contact
+SESS0085,2024-01-08,Google,Mobile,Australia,Features,1.0,1.16,No,No,Features
+SESS0086,2024-01-08,Google,Mobile,USA,Pricing,8.0,1.07,Yes,No,Dashboard
+SESS0087,2024-01-08,Social Media,Desktop,USA,Features,2.0,4.25,No,No,Blog
+SESS0088,2024-01-08,Direct,Desktop,India,Pricing,1.0,2.38,No,No,About
+SESS0089,2024-01-08,Email,Mobile,UK,Home,2.0,8.24,No,Yes,Pricing
+SESS0090,2024-01-08,Direct,Mobile,India,Blog,1.0,10.36,No,No,About
+SESS0091,2024-01-08,Google,Tablet,India,Features,,,No,No,Features
+SESS0092,2024-01-08,Social Media,Desktop,USA,Features,9.0,1.22,No,No,Dashboard
+SESS0093,2024-01-08,Social Media,Desktop,USA,Home,1.0,6.82,Yes,No,Pricing
+SESS0094,2024-01-08,Direct,Mobile,India,Pricing,4.0,1.45,No,Yes,Dashboard
+SESS0095,2024-01-08,Social Media,Desktop,India,Home,6.0,7.78,No,Yes,Contact
+SESS0096,2024-01-08,Direct,Tablet,USA,Home,7.0,2.48,No,No,Login
+SESS0097,2024-01-09,Direct,Mobile,India,Contact,2.0,4.96,Yes,No,Pricing
+SESS0098,2024-01-09,Direct,Desktop,USA,Home,6.0,0.45,Yes,No,About
+SESS0099,2024-01-09,Google,Mobile,India,Contact,7.0,4.4,Yes,No,Features
+SESS0100,2024-01-09,Google,Mobile,USA,Pricing,2.0,2.7,No,No,Checkout
+SESS0101,2024-01-09,Google,Desktop,USA,Home,2.0,3.98,No,No,Contact
+SESS0102,2024-01-09,Direct,Tablet,India,Pricing,7.0,0.83,Yes,No,Login
+SESS0103,2024-01-09,Google,Mobile,India,Blog,1.0,6.01,No,No,Checkout
+SESS0104,2024-01-09,Direct,Mobile,India,Features,8.0,8.94,No,Yes,Home
+SESS0105,2024-01-09,Email,Desktop,India,Blog,3.0,1.1,No,No,Contact
+SESS0106,2024-01-09,Google,Mobile,Australia,Features,6.0,0.45,No,No,Features
+SESS0107,2024-01-09,Direct,Desktop,India,Features,9.0,0.11,No,No,Blog
+SESS0108,2024-01-09,Social Media,Desktop,Canada,Blog,6.0,4.62,No,No,Pricing
+SESS0109,2024-01-10,Google,Tablet,India,Home,9.0,4.2,Yes,No,Dashboard
+SESS0110,2024-01-10,Google,Desktop,UK,Pricing,7.0,3.56,No,Yes,Features
+SESS0111,2024-01-10,Google,Desktop,UK,Home,9.0,1.19,No,No,Pricing
+SESS0112,2024-01-10,Google,Tablet,USA,Contact,2.0,2.23,No,No,Checkout
+SESS0113,2024-01-10,Email,Tablet,USA,Contact,8.0,4.06,No,Yes,Dashboard
+SESS0114,2024-01-10,Social Media,Mobile,USA,Home,8.0,,No,No,Signup
+SESS0115,2024-01-10,Direct,Mobile,India,Features,2.0,19.82,Yes,No,About
+SESS0116,2024-01-10,Email,Desktop,Australia,Contact,4.0,0.66,No,Yes,Home
+SESS0117,2024-01-10,Social Media,Desktop,Canada,Home,7.0,5.35,Yes,Yes,Contact
+SESS0118,2024-01-10,Google,Desktop,Australia,Pricing,4.0,2.33,Yes,No,Features
+SESS0119,2024-01-10,Email,Mobile,India,Contact,4.0,2.52,No,Yes,Home
+SESS0120,2024-01-10,Direct,Mobile,UK,Home,6.0,5.69,No,Yes,Blog
+SESS0121,2024-01-11,Social Media,Mobile,Australia,Features,6.0,5.31,Yes,Yes,Pricing
+SESS0122,2024-01-11,Email,Mobile,India,Home,3.0,21.33,No,Yes,Pricing
+SESS0123,2024-01-11,Google,Desktop,India,Contact,9.0,0.62,No,No,Features
+SESS0124,2024-01-11,Google,Desktop,UK,Contact,2.0,0.49,Yes,No,Login
+SESS0125,2024-01-11,Google,Desktop,USA,Contact,6.0,5.8,No,Yes,Login
+SESS0126,2024-01-11,Direct,Mobile,Canada,Pricing,7.0,3.89,No,Yes,Signup
+SESS0127,2024-01-11,Social Media,Desktop,India,Blog,9.0,1.44,No,No,About
+SESS0128,2024-01-11,Email,Mobile,UK,Blog,3.0,0.37,Yes,No,Dashboard
+SESS0129,2024-01-11,Google,Desktop,India,Home,3.0,0.4,No,No,Blog
+SESS0130,2024-01-11,Direct,Desktop,India,Blog,7.0,10.11,No,Yes,Home
+SESS0131,2024-01-11,Direct,Desktop,India,Home,4.0,0.96,No,No,Login
+SESS0132,2024-01-11,Google,Mobile,Canada,Pricing,8.0,1.76,Yes,No,Signup
+SESS0133,2024-01-12,Google,Mobile,UK,Home,7.0,1.16,No,No,Signup
+SESS0134,2024-01-12,Google,Desktop,USA,Home,5.0,1.97,Yes,No,Features
+SESS0135,2024-01-12,Email,Desktop,USA,Home,7.0,0.32,No,Yes,Blog
+SESS0136,2024-01-12,Google,Mobile,Canada,Features,3.0,3.29,Yes,No,Checkout
+SESS0137,2024-01-12,Direct,Desktop,USA,Home,2.0,0.32,No,No,Dashboard
+SESS0138,2024-01-12,Social Media,Mobile,Canada,Features,6.0,7.25,No,Yes,About
+SESS0139,2024-01-12,Google,Mobile,USA,Home,2.0,1.2,Yes,No,Contact
+SESS0140,2024-01-12,Referral,Desktop,USA,Home,3.0,3.49,Yes,No,Features
+SESS0141,2024-01-12,Referral,Desktop,USA,Pricing,6.0,9.54,Yes,Yes,Dashboard
+SESS0142,2024-01-12,Google,Tablet,India,Features,5.0,4.74,No,No,Contact
+SESS0143,2024-01-12,Direct,Desktop,UK,Home,8.0,3.43,No,No,Contact
+SESS0144,2024-01-12,Google,Desktop,USA,Features,9.0,1.76,No,No,Blog
+SESS0145,2024-01-13,Google,Mobile,India,Blog,3.0,1.82,No,No,Blog
+SESS0146,2024-01-13,Google,Tablet,Canada,Features,3.0,4.98,No,No,Home
+SESS0147,2024-01-13,Direct,Tablet,USA,Home,3.0,23.13,No,No,Signup
+SESS0148,2024-01-13,Direct,Mobile,USA,Home,6.0,4.88,No,No,Dashboard
+SESS0149,2024-01-13,Google,Desktop,Canada,Blog,1.0,3.67,No,No,Features
+SESS0150,2024-01-13,Google,Desktop,USA,Home,7.0,5.9,No,Yes,Pricing
+SESS0151,2024-01-13,Email,Mobile,India,Blog,1.0,2.82,No,No,Features
+SESS0152,2024-01-13,Google,Mobile,Australia,Pricing,5.0,0.28,Yes,No,Home
+SESS0153,2024-01-13,Google,Desktop,USA,Contact,8.0,3.72,No,No,About
+SESS0154,2024-01-13,Direct,Tablet,India,Features,4.0,,No,Yes,Signup
+SESS0155,2024-01-13,Referral,Desktop,India,Contact,5.0,0.87,No,No,Pricing
+SESS0156,2024-01-13,Google,Desktop,UK,Home,4.0,5.27,Yes,Yes,Login
+SESS0157,2024-01-14,Social Media,Desktop,USA,Features,4.0,1.01,No,No,About
+SESS0158,2024-01-14,Social Media,Desktop,USA,Pricing,8.0,3.45,No,Yes,Blog
+SESS0159,2024-01-14,Google,Desktop,Canada,Pricing,2.0,0.46,No,No,Contact
+SESS0160,2024-01-14,Social Media,Desktop,UK,Features,1.0,2.69,Yes,No,Login
+SESS0161,2024-01-14,Google,Desktop,India,Blog,3.0,6.35,No,No,Features
+SESS0162,2024-01-14,Direct,Mobile,India,Contact,9.0,1.92,No,No,Features
+SESS0163,2024-01-14,Direct,Mobile,India,Features,4.0,4.92,No,No,Blog
+SESS0164,2024-01-14,Direct,Mobile,UK,Pricing,5.0,7.14,No,Yes,Home
+SESS0165,2024-01-14,Google,Tablet,India,Pricing,2.0,11.79,No,Yes,Dashboard
+SESS0166,2024-01-14,Social Media,Desktop,USA,Features,4.0,1.2,No,No,Login
+SESS0167,2024-01-14,Google,Desktop,UK,Home,2.0,2.29,Yes,No,Login
+SESS0168,2024-01-14,Google,Mobile,Canada,Home,2.0,0.74,No,No,Checkout
+SESS0169,2024-01-15,Google,Desktop,India,Home,4.0,22.01,No,Yes,About
+SESS0170,2024-01-15,Direct,Tablet,Canada,Home,6.0,11.78,Yes,Yes,Signup
+SESS0171,2024-01-15,Social Media,Desktop,India,Home,7.0,3.49,Yes,No,About
+SESS0172,2024-01-15,Google,Tablet,Canada,Home,3.0,8.3,Yes,No,Dashboard
+SESS0173,2024-01-15,Direct,Desktop,India,Home,3.0,3.31,No,No,Features
+SESS0174,2024-01-15,Google,Mobile,USA,Home,6.0,4.4,No,No,Features
+SESS0175,2024-01-15,Direct,Mobile,UK,Contact,,0.42,No,No,Features
+SESS0176,2024-01-15,Google,Tablet,India,Pricing,2.0,6.33,No,Yes,Checkout
+SESS0177,2024-01-15,Social Media,Desktop,India,Home,8.0,0.61,No,No,Features
+SESS0178,2024-01-15,Google,Mobile,UK,Features,5.0,7.87,Yes,Yes,Dashboard
+SESS0179,2024-01-15,Email,Tablet,UK,Home,1.0,6.86,Yes,Yes,Blog
+SESS0180,2024-01-15,Google,Mobile,USA,Contact,3.0,5.55,No,No,Signup
+SESS0181,2024-01-16,Google,Mobile,UK,Features,8.0,0.17,Yes,No,Dashboard
+SESS0182,2024-01-16,Google,Mobile,USA,Home,4.0,1.63,Yes,No,Signup
+SESS0183,2024-01-16,Email,Desktop,India,Pricing,7.0,1.37,No,Yes,Dashboard
+SESS0184,2024-01-16,Email,Mobile,India,Blog,2.0,2.01,No,No,Features
+SESS0185,2024-01-16,Google,Mobile,India,Contact,7.0,0.41,No,No,Blog
+SESS0186,2024-01-16,Social Media,Tablet,Canada,Pricing,5.0,12.44,No,Yes,Login
+SESS0187,2024-01-16,Social Media,Desktop,USA,Features,5.0,3.63,No,No,About
+SESS0188,2024-01-16,Direct,Desktop,USA,Home,6.0,1.64,No,No,Contact
+SESS0189,2024-01-16,Direct,Tablet,USA,Contact,9.0,2.28,No,No,Blog
+SESS0190,2024-01-16,Google,Mobile,Australia,Home,6.0,2.67,No,No,Login
+SESS0191,2024-01-16,Google,Desktop,India,Contact,8.0,4.13,Yes,No,Home
+SESS0192,2024-01-16,Email,Mobile,USA,Features,7.0,3.26,No,Yes,Dashboard
+SESS0193,2024-01-17,Email,Desktop,USA,Features,9.0,11.33,No,Yes,Home
+SESS0194,2024-01-17,Direct,Desktop,USA,Pricing,4.0,3.09,No,Yes,Login
+SESS0195,2024-01-17,Google,Desktop,India,Home,2.0,21.82,No,No,Blog
+SESS0196,2024-01-17,Google,Desktop,Canada,Home,7.0,8.58,No,Yes,Dashboard
+SESS0197,2024-01-17,Social Media,Mobile,Australia,Home,,1.05,Yes,No,Contact
+SESS0198,2024-01-17,Email,Desktop,USA,Home,1.0,12.01,No,Yes,Features
+SESS0199,2024-01-17,Email,Tablet,UK,Features,9.0,0.56,Yes,Yes,Dashboard
+SESS0200,2024-01-17,Social Media,Tablet,Australia,Home,9.0,7.65,Yes,Yes,Dashboard
+SESS0201,2024-01-17,Direct,Mobile,UK,Home,2.0,2.16,Yes,No,Blog
+SESS0202,2024-01-17,Google,Mobile,India,Contact,3.0,9.47,No,No,Blog
+SESS0203,2024-01-17,Google,Desktop,USA,Blog,,9.11,Yes,Yes,Login
+SESS0204,2024-01-17,Email,Mobile,USA,Contact,5.0,,No,Yes,Pricing
+SESS0205,2024-01-18,Direct,Mobile,USA,Contact,1.0,7.02,Yes,No,Dashboard
+SESS0206,2024-01-18,Google,Desktop,UK,Home,8.0,,No,No,About
+SESS0207,2024-01-18,Google,Tablet,Australia,Home,8.0,0.38,Yes,No,Dashboard
+SESS0208,2024-01-18,Social Media,Mobile,Australia,Features,4.0,2.32,No,No,Login
+SESS0209,2024-01-18,Google,Tablet,USA,Features,7.0,0.86,No,No,Signup
+SESS0210,2024-01-18,Google,Mobile,India,Home,,5.34,No,No,Home
+SESS0211,2024-01-18,Direct,Mobile,Australia,Blog,6.0,1.91,Yes,No,Features
+SESS0212,2024-01-18,Social Media,Desktop,Canada,Home,9.0,16.71,No,Yes,Pricing
+SESS0213,2024-01-18,Social Media,Tablet,India,Home,1.0,4.61,No,No,Contact
+SESS0214,2024-01-18,Google,Mobile,Australia,Pricing,5.0,7.78,No,Yes,Contact
+SESS0215,2024-01-18,Social Media,Desktop,Canada,Pricing,4.0,0.64,Yes,No,Contact
+SESS0216,2024-01-18,Google,Desktop,USA,Pricing,8.0,8.91,Yes,Yes,Blog
+SESS0217,2024-01-19,Google,Desktop,USA,Home,1.0,11.52,No,No,Contact
+SESS0218,2024-01-19,Social Media,Mobile,USA,Blog,9.0,3.0,No,No,Features
+SESS0219,2024-01-19,Direct,Tablet,India,Home,6.0,4.19,No,No,Home
+SESS0220,2024-01-19,Social Media,Desktop,India,Home,,6.51,No,Yes,Contact
+SESS0221,2024-01-19,Social Media,Mobile,Canada,Blog,9.0,0.86,No,No,Dashboard
+SESS0222,2024-01-19,Direct,Desktop,India,Contact,5.0,3.14,Yes,No,Dashboard
+SESS0223,2024-01-19,Google,Tablet,India,Blog,5.0,2.29,No,No,Blog
+SESS0224,2024-01-19,Google,Mobile,USA,Blog,5.0,0.71,Yes,No,Features
+SESS0225,2024-01-19,Google,Mobile,USA,Features,1.0,2.06,No,No,Home
+SESS0226,2024-01-19,Google,Desktop,Canada,Pricing,1.0,0.32,No,No,Pricing
+SESS0227,2024-01-19,Referral,Desktop,India,Home,8.0,0.12,No,No,Login
+SESS0228,2024-01-19,Google,Desktop,India,Pricing,8.0,0.65,Yes,No,Home
+SESS0229,2024-01-20,Email,Desktop,UK,Home,,14.85,Yes,Yes,Login
+SESS0230,2024-01-20,Direct,Mobile,USA,Home,4.0,3.59,Yes,No,Signup
+SESS0231,2024-01-20,Social Media,Mobile,India,Features,2.0,15.19,Yes,No,Login
+SESS0232,2024-01-20,Direct,Tablet,USA,Pricing,2.0,2.55,Yes,No,About
+SESS0233,2024-01-20,Direct,Tablet,India,Home,9.0,1.68,No,No,Dashboard
+SESS0234,2024-01-20,Direct,Mobile,India,Home,5.0,3.17,Yes,No,Features
+SESS0235,2024-01-20,Google,Mobile,USA,Features,4.0,,Yes,No,Checkout
+SESS0236,2024-01-20,Social Media,Tablet,USA,Home,1.0,,No,No,Blog
+SESS0237,2024-01-20,Google,Mobile,Canada,Blog,7.0,4.61,No,No,About
+SESS0238,2024-01-20,Google,Desktop,USA,Pricing,3.0,1.1,No,No,Login
+SESS0239,2024-01-20,Direct,Desktop,USA,Pricing,6.0,4.35,Yes,No,Contact
+SESS0240,2024-01-20,Google,Desktop,USA,Pricing,,4.73,No,Yes,Features
+SESS0241,2024-01-21,Email,Tablet,India,Blog,5.0,0.74,Yes,Yes,About
+SESS0242,2024-01-21,Referral,Mobile,UK,Home,5.0,0.28,Yes,No,Blog
+SESS0243,2024-01-21,Email,Desktop,India,Features,1.0,6.83,No,Yes,Dashboard
+SESS0244,2024-01-21,Google,Mobile,Australia,Pricing,1.0,2.77,Yes,No,Features
+SESS0245,2024-01-21,Google,Mobile,India,Home,3.0,0.27,No,No,Blog
+SESS0246,2024-01-21,Email,Desktop,USA,Blog,4.0,,No,Yes,Signup
+SESS0247,2024-01-21,Direct,Desktop,India,Features,5.0,0.27,Yes,No,Signup
+SESS0248,2024-01-21,Referral,Mobile,Australia,Features,2.0,5.34,No,No,Blog
+SESS0249,2024-01-21,Referral,Mobile,USA,Blog,,18.52,Yes,Yes,About
+SESS0250,2024-01-21,Email,Mobile,USA,Blog,2.0,1.23,No,No,Features
+SESS0251,2024-01-21,Google,Mobile,India,Features,9.0,0.69,No,No,About
+SESS0252,2024-01-21,Google,Mobile,UK,Blog,2.0,,No,No,Pricing
+SESS0253,2024-01-22,Email,Mobile,India,Features,9.0,1.63,No,Yes,Login
+SESS0254,2024-01-22,Google,Mobile,Canada,Features,,0.48,Yes,No,Pricing
+SESS0255,2024-01-22,Google,Mobile,India,Features,8.0,5.3,No,Yes,Signup
+SESS0256,2024-01-22,Direct,Desktop,India,Features,2.0,0.29,Yes,No,Dashboard
+SESS0257,2024-01-22,Email,Desktop,India,Home,7.0,3.2,No,Yes,Home
+SESS0258,2024-01-22,Social Media,Desktop,USA,Blog,6.0,25.71,No,Yes,Login
+SESS0259,2024-01-22,Direct,Mobile,USA,Blog,4.0,7.57,Yes,Yes,Signup
+SESS0260,2024-01-22,Google,Mobile,India,Home,7.0,4.3,No,No,About
+SESS0261,2024-01-22,Direct,Mobile,UK,Blog,4.0,,Yes,No,About
+SESS0262,2024-01-22,Referral,Desktop,USA,Home,2.0,4.4,No,No,About
+SESS0263,2024-01-22,Google,Desktop,USA,Home,7.0,,No,No,Dashboard
+SESS0264,2024-01-22,Direct,Desktop,USA,Features,8.0,2.5,No,No,Pricing
+SESS0265,2024-01-23,Email,Desktop,USA,Home,2.0,0.63,No,No,Home
+SESS0266,2024-01-23,Social Media,Mobile,USA,Blog,5.0,9.8,Yes,Yes,About
+SESS0267,2024-01-23,Social Media,Desktop,India,Blog,1.0,2.69,Yes,No,Checkout
+SESS0268,2024-01-23,Social Media,Desktop,India,Pricing,7.0,0.97,Yes,No,Login
+SESS0269,2024-01-23,Google,Tablet,Canada,Home,8.0,2.06,Yes,No,Features
+SESS0270,2024-01-23,Google,Desktop,Australia,Home,6.0,2.41,Yes,No,Checkout
+SESS0271,2024-01-23,Social Media,Mobile,USA,Features,5.0,7.91,No,Yes,Home
+SESS0272,2024-01-23,Social Media,Mobile,India,Contact,6.0,5.95,No,Yes,Dashboard
+SESS0273,2024-01-23,Email,Desktop,USA,Features,2.0,6.6,No,Yes,Home
+SESS0274,2024-01-23,Email,Mobile,USA,Home,1.0,0.05,Yes,No,Features
+SESS0275,2024-01-23,Direct,Mobile,India,Features,7.0,2.42,No,No,Login
+SESS0276,2024-01-23,Direct,Tablet,India,Pricing,7.0,2.95,No,Yes,Features
+SESS0277,2024-01-24,Social Media,Desktop,UK,Features,2.0,0.09,Yes,No,Blog
+SESS0278,2024-01-24,Direct,Tablet,UK,Home,2.0,1.35,No,No,Login
+SESS0279,2024-01-24,Social Media,Desktop,India,Features,1.0,6.43,No,No,Home
+SESS0280,2024-01-24,Social Media,Desktop,India,Pricing,8.0,0.66,Yes,No,About
+SESS0281,2024-01-24,Email,Desktop,India,Contact,8.0,3.45,No,Yes,Home
+SESS0282,2024-01-24,Google,Tablet,UK,Home,1.0,1.09,No,No,Home
+SESS0283,2024-01-24,Google,Desktop,India,Features,8.0,0.05,Yes,No,Login
+SESS0284,2024-01-24,Google,Desktop,India,Contact,9.0,1.24,No,No,Blog
+SESS0285,2024-01-24,Direct,Mobile,UK,Home,4.0,,No,Yes,Home
+SESS0286,2024-01-24,Google,Desktop,India,Contact,1.0,7.28,No,No,Checkout
+SESS0287,2024-01-24,Direct,Desktop,UK,Features,1.0,14.44,No,No,Signup
+SESS0288,2024-01-24,Direct,Desktop,India,Home,3.0,3.01,No,No,Contact
+SESS0289,2024-01-25,Google,Desktop,India,Home,5.0,0.52,No,No,Contact
+SESS0290,2024-01-25,Direct,Desktop,India,Features,,3.57,No,No,Home
+SESS0291,2024-01-25,Google,Desktop,UK,Home,,2.73,Yes,No,Checkout
+SESS0292,2024-01-25,Google,Mobile,Canada,Pricing,2.0,8.37,No,Yes,About
+SESS0293,2024-01-25,Social Media,Desktop,Canada,Home,2.0,0.46,No,No,Dashboard
+SESS0294,2024-01-25,Google,Desktop,USA,Features,6.0,3.01,No,No,Dashboard
+SESS0295,2024-01-25,Google,Mobile,UK,Home,9.0,0.73,Yes,No,Login
+SESS0296,2024-01-25,Direct,Desktop,India,Blog,1.0,1.77,No,No,Contact
+SESS0297,2024-01-25,Social Media,Mobile,India,Contact,9.0,6.02,Yes,Yes,Home
+SESS0298,2024-01-25,Google,Desktop,Canada,Contact,9.0,2.91,Yes,No,Dashboard
+SESS0299,2024-01-25,Direct,Desktop,India,Features,9.0,2.12,Yes,No,Home
+SESS0300,2024-01-25,Google,Desktop,India,Home,5.0,2.26,Yes,No,Login
